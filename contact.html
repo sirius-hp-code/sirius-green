@@ -26,93 +26,85 @@
 
     <div class="mountain"><img src="./contact_images/contact_mountain.png" alt=""></div>
 
-    <form action="#">
+    <!-- Googleフォーム送信用の非表示iframe（画面遷移を防ぐため） -->
+    <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;" onload="if(submitted){alert('お問い合わせを受け付けました。ありがとうございます。'); window.location.href='index.html';}"></iframe>
+
+    <form id="sirius-contact-form"
+          action="https://docs.google.com/forms/d/e/1FAIpQLSehjyuK7qSKeuYXoEWccSgD1CBS7EqDlayHc4Z9z7bWzsO7dw/formResponse"
+          method="POST"
+          target="hidden_iframe"
+          onsubmit="submitted=true;">
+
         <div class="formItem">
             <p class="formL"><span class="req">必須</span>お問い合わせ内容</p>
-
-            <!--<div class="formR radio">
-                <label><input type="radio" name="kind" value="0">見学予約</label> <label><input type="radio" name="kind"
-                        value="1">お問合せ</label>
-            </div>-->
 
             <div class="radio-group">
                 <label class="radio-wrapper">
                     <span>見学予約</span>
-                    <input type="radio" name="inquiry_type" value="0">
+                    <input type="radio" name="entry.956533074" value="見学予約" required>
                     <span class="custom-radio"></span>
                 </label>
 
                 <label class="radio-wrapper">
                     <span>お問合せ</span>
-                    <input type="radio" name="inquiry_type" value="1">
+                    <input type="radio" name="entry.956533074" value="お問合せ" required>
                     <span class="custom-radio"></span>
                 </label>
             </div>
-
         </div>
 
         <div class="formItem">
             <p class="formL"><span class="req">必須</span>お名前</p>
             <div class="formR">
-                <label><input type="text" name="name" required></label></p>
+                <label><input type="text" name="entry.1984968814" required></label>
             </div>
         </div>
 
         <div class="formItem">
             <p class="formL"><span class="req">必須</span>電話番号</p>
             <div class="formR">
-                <label><input type="tel" name="tel" required></label></p>
+                <label><input type="tel" name="entry.1561327767" required></label>
             </div>
         </div>
 
         <div class="formItem">
             <p class="formL"><span class="req">必須</span>メールアドレス</p>
             <div class="formR">
-                <label><input type="email" name="email" required></label></p>
+                <label><input type="email" name="entry.484014897" required></label>
             </div>
         </div>
 
         <div class="formItem">
             <p class="formL"><span class="any">任意</span>障害福祉サービス受給者証</p>
-            <!--<div class="formR radio">
-                <label><input type="radio" name="kind" value="0">有</label> <label><input type="radio" name="kind"
-                        value="1">無</label>
-            </div>-->
 
             <div class="radio-group">
                 <label class="radio-wrapper">
-                    <span>　　有　</span>
-                    <input type="radio" name="recipient_card" value="0">
+                    <span>  有 </span>
+                    <input type="radio" name="entry.743370237" value="有">
                     <span class="custom-radio"></span>
                 </label>
 
                 <label class="radio-wrapper">
-                    <span>　　無　</span>
-                    <input type="radio" name="recipient_card" value="1">
+                    <span>  無 </span>
+                    <input type="radio" name="entry.743370237" value="無">
                     <span class="custom-radio"></span>
                 </label>
             </div>
-
-
         </div>
 
         <div class="formItem">
             <p class="formL"><span class="any">任意</span>現在の就労状況</p>
-            <!--<div class="formR radio">
-                <label><input type="radio" name="kind" value="0">離職中</label> <label><input type="radio" name="kind"
-                        value="1">在職中</label>
-            </div>-->
 
             <div class="radio-group">
                 <label class="radio-wrapper">
-                    <span>　離職中</span>
-                    <input type="radio" name="employment_status" value="0">
+                    <span> 離職中</span>
+                    <input type="radio" name="entry.1564059036" value="離職中">
                     <span class="custom-radio"></span>
                 </label>
 
                 <label class="radio-wrapper">
-                    <span>　在職中</span>
-                    <input type="radio" name="employment_status" value="1">
+                    <span> 在職中</span>
+                    <input type="radio" name="entry.1564059036" value="在職中">
                     <span class="custom-radio"></span>
                 </label>
             </div>
@@ -122,36 +114,29 @@
             <div class="formItem">
                 <p class="formL"><span class="req">必須</span>見学希望日：第1希望</p>
                 <div class="formR">
-                    <label><input type="date" name="tour_date_1" required></label></p>
+                    <label><input type="date" name="entry.1268987641" required></label>
                 </div>
             </div>
 
             <div class="formItem">
                 <p class="formL"><span class="req">必須</span>見学希望日：第2希望</p>
                 <div class="formR">
-                    <label><input type="date" name="tour_date_2" required></label></p>
+                    <label><input type="date" name="entry.401663256" required></label>
                 </div>
             </div>
 
             <div class="formItem">
                 <p class="formL"><span class="req">必須</span>見学希望日：第3希望</p>
                 <div class="formR">
-                    <label><input type="date" name="tour_date_3" required></label></p>
+                    <label><input type="date" name="entry.1742494487" required></label>
                 </div>
             </div>
-
-            <!-- <div class="formItem">
-                <p class="formL"><span class="req">必須</span>第3希望</p>
-                <div class="formR">
-                    <label><input type="text" name="name" required></label></p>
-                </div>
-            </div> -->
-
         </div>
+
         <div class="formItem">
             <p class="formL"><span class="req">必須</span>お問い合わせ内容</p>
             <div class="formR02">
-                <label><textarea name="name" rows="8"></textarea></label></p>
+                <label><textarea name="entry.1011038909" rows="8" required></textarea></label>
             </div>
         </div>
 
@@ -159,10 +144,9 @@
             <p class="btn"><input type="image" src="./contact_images/contact_btn.png" alt="送信する"></p>
         </div>
 
-
     </form>
 
-    <!-- アクセス　はじまり -->
+    <!-- アクセス はじまり -->
 
     <div id="access">
 
@@ -174,8 +158,8 @@
                         <h3>所在地</h3>
                         <p>〒 540-0005大阪府大阪市中央区上町<br>
                             1-27-16-2F<br>
-                            営業時間　午前09:00～午後06:00<br>
-                            電話番号　06-4303-5880<br>
+                            営業時間 午前09:00～午後06:00<br>
+                            電話番号 06-4303-5880<br>
                             メールアドレス sirius@pipe.co.jp<br>
                         <p class="walk">谷町六丁目駅⑦出口から徒歩５分</p>
                         </p>
@@ -220,13 +204,17 @@
             </div>
         </div>
     </div>
-    <!-- アクセス　おわり -->
+    <!-- アクセス おわり -->
     <footer>
         <div class="leaf">
             <a href="#contact">TOPにもどる</a>
         </div>
         <small>© 就労継続支援A型事業所 シリウス</small>
     </footer>
+
+    <script>
+        var submitted = false;
+    </script>
 
 </body>
 
